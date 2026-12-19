@@ -8,19 +8,41 @@
     <title>Document</title>
 </head>
 <body>
-    <a href="#abc" class="btn btn-danger" data-bs-toggle="offcanvas">
-        link with href
-    </a>
-    <button class="btn btn-danger" data-bs-toggle="offcanvas" data-bs-target="#abc">
+    <div>
+        <button class="btn btn-danger" data-bs-toggle="offcanvas" data-bs-target="#abc">
         button
-    </button>
-    <div class="offcanvas offcanvas-bottom" id="abc">
-        <div class="offcanvas-header">
-            <h5 class="offcanvas-title">Offcanvas</h5>
-            <button type="button" class="btn btn-close" data-bs-dismiss="offcanvas"></button>
+        </button>
+        <div class="offcanvas offcanvas-top" id="abc">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title">Offcanvas</h5>
+                <button type="button" class="btn btn-close" data-bs-dismiss="offcanvas"></button>
+            </div>
+           <div>
+               <img src="../Tasks/image.png" alt="..." class="w-100 h-auto">
+            </div> 
+            <div class="offcanvas-body">
+                <p>
+                    Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit accusamus corporis iusto consectetur dolor distinctio maiores quibusdam facilis excepturi voluptatum quasi praesentium ipsum totam harum placeat, ut eos in temporibus.
+                </p>
+            </div>
         </div>
-        <div class="offcanvas-body">Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit accusamus corporis iusto consectetur dolor distinctio maiores quibusdam facilis excepturi voluptatum quasi praesentium ipsum totam harum placeat, ut eos in temporibus.</div>
-       <img src="../Tasks/image.png" alt="..." class="w-100 h-auto">
+    </div>
+
+
+   
+    <br>
+    <div>
+        <a href="#abc" class="btn btn-danger" data-bs-toggle="offcanvas">
+        link with href
+        </a>
+        <div class="offcanvas offcanvas-end" id="abc">
+            <div class="offcanvas-header">
+                <h5 class="offcanvas-title">Offcanvas</h5>
+                <button type="button" class="btn btn-close" data-bs-dismiss="offcanvas"></button>
+            </div>
+            <div class="offcanvas-body">Lorem ipsum dolor sit amet consectetur adipisicing elit. Odit accusamus corporis iusto consectetur dolor distinctio maiores quibusdam facilis excepturi voluptatum quasi praesentium ipsum totam harum placeat, ut eos in temporibus.</div>
+            <img src="../Tasks/image.png" alt="..." class="w-100 h-auto">
+        </div>
     </div>
 </body>
 </html>

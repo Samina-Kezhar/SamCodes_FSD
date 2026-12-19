@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let fruits=['apple','mango']
+        fruits.push("orange");
+        console.log(fruits);
+        
+        let num=[28,1,8]
+        let removed=num.pop();
+        console.log(removed);
+        console.log(num);
+        
+        let nums=[1,2,3,4]
+        let squares=nums.map(function(num){
+            return num*num;
+        })
+        console.log(squares);
+        
+
+        let ages=[18,20,24,10]
+        let adults=ages.filter(function(age){
+            return age>=18;
+        })
+        console.log(adults);
+
+        let names=['ali','azhar','mustafa']
+        names.forEach(function(name){
+            console.log("hello"+name);
+            
+        })
+        
+
+        let colors=['black','white','blue']
+        console.log(colors.includes("pink"));
+        console.log(colors.includes("green"));
+
+        
+        let users=[
+            {id:1,name:'Ali'},
+            {id:2,name:'Azhar'},
+            {id:3,name:'mustafa'}
+        ]
+        let user=users.find(function(u){
+            return u.id===2
+        })
+        console.log(user);
+        
+    </script>
+</body>
+</html>

@@ -9,16 +9,25 @@
     <title>Document</title>
 </head>
 <body>
-    <p>
+    <div>
         <a href="#collapseEx" class="btn btn-danger" data-bs-toggle="collapse">
             with href link
         </a>
-        <button class=" btn btn-info" data-bs-toggle="collapse" data-bs-target="#collapseEx" >
+     <div class="collapse" id="collapseEx">
+        <div class="card card-body">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Molestiae ducimus voluptate sunt magnam deleniti voluptates asperiores rem. Iste repellat modi laudantium nesciunt quaerat aut voluptates laborum! Quisquam natus dicta molestiae.</div>
+     </div>
+        
+    </div>
+
+    <div>
+        <button class=" btn btn-info" data-bs-toggle="collapse" data-bs-target="#collapseEx1" >
             button with data-bs-target
         </button>
-    </p>
-     <div class="collapse" id="collapseEx">
-        <div>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Molestiae ducimus voluptate sunt magnam deleniti voluptates asperiores rem. Iste repellat modi laudantium nesciunt quaerat aut voluptates laborum! Quisquam natus dicta molestiae.</div>
-     </div>
+        <div class="collapse" id="collapseEx1">
+           <div class="card card-body">Lorem ipsum dolor, sit amet consectetur adipisicing elit. Molestiae ducimus voluptate sunt magnam deleniti voluptates asperiores rem. Iste repellat modi laudantium nesciunt quaerat aut voluptates laborum! Quisquam natus dicta molestiae.</div>
+        </div>
+        
+    </div>
+    
 </body>
 </html>

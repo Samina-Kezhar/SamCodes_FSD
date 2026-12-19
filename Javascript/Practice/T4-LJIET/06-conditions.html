@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // IF
+        let abc=true;
+        if(abc){
+            console.log("welcome");
+            
+        }
+
+        // IF-ELSE
+        let age=16;
+        if(age>=18){
+            console.log("adult");
+        }
+        else{
+            console.log("minor");
+        }
+
+        // IF-ELSE IF-ELSE
+        let score=82;
+        if(score>90){
+            console.log("grade a"); 
+        }
+        else if(score>=75){
+            console.log("grade b");
+        }
+        else{
+            console.log("grade c");
+        }
+
+        // SWITCH
+        let role="admin";
+        switch (role) {
+            case "admin":
+                console.log("full access");
+                break;
+            case "editor":
+                console.log("edit access");
+                break;
+             case "viewer":
+                console.log("read access");
+            default:
+                console.log("no access");
+                break;
+        }
+
+        // TERNARY OPERATOR
+        let Age=20;
+        let result=Age>=18?"adult":"Minor"
+        console.log(result);
+        
+    </script>
+</body>
+</html>

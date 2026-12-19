@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // PRIMITIVE DATATYPE
+        var a=undefined;  //UNDEFINED
+        var b='test';     //STRING
+        var c=true;       //BOOLEAN
+        var d=5;          //NUMBER
+        var e=null;       //NULL
+        document.write(typeof(a)+"<br>")
+        document.write(typeof(b)+"<br>")
+        document.write(typeof(c)+"<br>")
+        document.write(typeof(d)+"<br>")
+        document.write(typeof(e)+"<br>")
+
+        // NON-PREMITIVE DATATYPE
+        // 01.OBJECT
+        const person={
+            fname:"samina",
+            lname:"hararwala"
+        }
+
+        document.write(person.fname+" ");
+        document.write(person["lname"]+" "+'<br>');
+
+        // 02.ARRAY
+        const fruits=['graps','orange','mango']
+        document.write(fruits[0]+'<br>')
+        document.write(fruits[fruits.length-1])
+
+
+
+
+    </script>
+</body>
+</html>
