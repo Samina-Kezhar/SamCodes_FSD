@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="t1">
+    <input type="submit" value="" onclick="fun()">
+
+    <input type="text" id="12">
+    <input type="submit" value="" onclick="fun1()">
+
+     <input type="text" id="13">
+    <input type="submit" value="" onclick="fun2()">
+     
+    <input type="text" id="14">
+    <input type="submit" value="" onclick="fun3()">
+    
+    <input type="text" id="15">
+    <input type="submit" value="" onclick="fun4()">
+
+    <input type="text" id="16">
+    <input type="submit" value="" onclick="fun5()">
+
+    <input type="text" id="17">
+    <input type="submit" value="" onclick="fun6()">
+
+    <input type="text" id="18">
+    <input type="submit" value="" onclick="fun7()">
+
+    <input type="text" id="19">
+    <input type="submit" value="" onclick="fun8()">
+
+    <input type="text" id="20">
+    <input type="submit" value="" onclick="fun9()">
+
+    <input type="text" id="21">
+    <input type="submit" value="" onclick="fun10()">
+
+    <input type="text" id="22">
+    <input type="submit" value="" onclick="fun11()">
+
+
+    <!--^\d{10}$/
+         {n} max n
+         {n,} minimum n till infinite
+         {n,m}----minimum n maximum m
+         \d [0-9]
+         \D [^0-9]
+         \w [A-Z a-z 0-9]
+         \W [^A-Z a-z 0-9]-->
+</body>
+<script>
+    function fun() {
+        pat=/abc/;
+        u=document.getElementById("t1").value;
+        if(pat.test(u)){
+            alert("matched")
+        }else{
+            alert("not matched")
+        }
+    }
+
+     function fun1() {
+        pat=/abc/i;
+        u=document.getElementById("12").value;
+        if(pat.test(u)){
+            alert("matched")
+        }else{
+            alert("not matched")
+        }
+    }
+
+    function fun2() {
+        pat=/[abc]/;
+        u=document.getElementById("13").value;
+        if(pat.test(u)){
+            alert("matched")
+        }else{
+            alert("not matched")
+        }
+    }function fun3() {
+        pat=/[^abc]/;
+        u=document.getElementById("14").value;
+        if(pat.test(u)){
+            alert("matched")
+        }else{
+            alert("not matched")
+        }
+    }
+
+    function fun4() {
+        pat=/[0-9]/;
+        u=document.getElementById("15").value;
+        if(pat.test(u)){
+            alert("matched")
+        }else{
+            alert("not matched")
+        }
+    }
+
+    function fun5() {
+        pat=/[^0-9]/;
+        u=document.getElementById("16").value;
+        if(pat.test(u)){
+            alert("matched")
+        }else{
+            alert("not matched")
+        }
+    }
+
+    function fun6() {
+        pat=/(x|y)/;
+        u=document.getElementById("17").value;
+        if(pat.test(u)){
+            alert("matched")
+        }else{
+            alert("not matched")
+        }
+    }
+
+     function fun7() {
+        pat=/^A/i;
+        u=document.getElementById("18").value;
+        if(pat.test(u)){
+            alert("matched")
+        }else{
+            alert("not matched")
+        }
+    }
+
+     function fun8() {
+        pat=/(Ba*)/;    //a*
+        u=document.getElementById("19").value;
+        if(pat.test(u)){
+            alert("matched")
+        }else{
+            alert("not matched")
+        }
+    }
+
+     function fun9() {
+        pat=/t$/;
+        u=document.getElementById("20").value;
+        if(pat.test(u)){
+            alert("matched")
+        }else{
+            alert("not matched")
+        }
+    }
+
+    function fun10() {
+        pat=/^[A-Z a-z]$/;
+        u=document.getElementById("21").value;
+        if(pat.test(u)){
+            alert("matched")
+        }else{
+            alert("not matched")
+        }
+    }
+
+    function fun11() {
+        pat=/^\d{10}$/;
+        u=document.getElementById("22").value;
+        if(pat.test(u)){
+            alert("matched")
+        }else{
+            alert("not matched")
+        }
+    }
+</script>
+</html>

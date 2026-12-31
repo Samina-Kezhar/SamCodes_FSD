@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function fun(a,b,...c) {
+            console.log(a);
+            console.log(b);   
+            console.log(c);   
+        }
+        fun(28,18,37,9)
+
+        function F(...args) {
+            console.log(args); 
+        }
+        F(1,2,3,4,5)
+
+
+        function func(a,b,...c) {
+            console.log(`${a}${b}`);
+            console.log(c);
+            console.log(c[0]);
+            console.log(c.length);
+            console.log(c.indexOf('pqr'));
+            console.log(c.indexOf('abc'));
+            
+        }
+        func('abc','xyz','pqr','mno','str');
+    </script>
+</body>
+</html>

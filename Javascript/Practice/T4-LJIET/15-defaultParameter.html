@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function mul(a,b) {
+            return a*b;
+        }
+        let num1=mul(5);
+        console.log(num1);
+        let num2=mul(5,6);
+        console.log(num2);
+
+
+        function mul1(a,b=3) {
+            return a*b;
+        }
+        let num3=mul1(5);
+        console.log(num3);
+        let num4=mul1(5,6);
+        console.log(num4);
+    </script>
+</body>
+</html>

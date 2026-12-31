@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- write a js to validate user name and password
+        password length must be 6-12 char and username should not be start with _,@and any num also both must not be blank -->
+    name: <input type="text" id="t1"><br>
+    pass: <input type="text" id="p1"><br>
+    <input type="submit" value="submit" onclick="fun()">
+    <h3 id="test"></h3>
+
+</body>
+<script>
+    function fun() {
+        userpat=/^[_@0-9]/;
+        passpat=/^\w{6,12}$/
+
+        var uname=document.getElementById("t1").value;
+        var pass=document.getElementById("p1").value;
+        var msg=document.getElementById("test");
+
+        if (uname.length===0||pass.length===0) {
+            msg.innerHTML='must not be blank'
+        }
+        else if(userpat.test(uname)){
+            msg.innerHTML='u name must not start with _@ 0-9'
+        }
+        else if(!passpat.test(pass)){
+            msg.innerHTML='length must be 6 to12'
+        }
+        else{
+            msg.innerHTML='welcome:'+uname;
+        }
+    }
+</script>
+</html>

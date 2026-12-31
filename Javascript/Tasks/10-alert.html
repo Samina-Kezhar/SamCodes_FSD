@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- write a js program that displays an alert mesg "welcome user" when the page loads
+        then display a confirmation box asking "do you want to continue?"
+        if user clicks ok,propmt the user to enter 2 numbers and calculate the sum of it.display the result in alert box
+        if the user cancel,display an alert mesh thankyou -->
+        <script>
+            alert("Welcome user")
+            let conf=confirm("DO you want to continue")
+            if (conf==true) {
+                let a=prompt("enter 1st number")
+                let b=prompt("enter 2nd number")
+                var sum=parseInt(a)+parseInt(b)
+                alert(sum)
+            }else{
+                alert("Thankyou")
+            }
+        </script>
+</body>
+</html>

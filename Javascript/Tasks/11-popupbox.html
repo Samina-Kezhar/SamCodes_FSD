@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- write an ES6 js program to calculate the amount of a product using function with a default parameter
+     1.use prompt to accept customer's name and product price
+     2.use confirm to ask whether customer wants to apply discount,if true apply the discount of 10%,if false calculate the bill without any discount
+     3.use alert to display customers name ,original price and final amount -->
+     <script>
+        function cus(price,discount=10) {
+            let discountAmt=(price*discount)/100;
+            let finalAmt=price-discountAmt;
+            return finalAmt;
+        }
+        let name=prompt("enter your name")
+        let price=prompt("enter Product Price")
+        let choice=confirm("Do you want discount")
+        if (choice==true) {
+            let Amount=cus(price)
+            alert(`customer:${name} Original Amout:${price} Final amount${Amount}`)
+        }else{
+            let Amount=cus(price,0)
+            alert(`customer:${name} Original Amout:${price} Final amount${Amount}`)
+        }
+     </script>
+</body>
+</html>

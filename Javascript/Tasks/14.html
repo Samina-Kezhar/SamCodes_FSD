@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body id="bd">
+    <!-- Ques- write js to handle following mouse events:
+         1-if mouse is over heading it should turn yellow and if it goes out it should turn blue.
+         2-if find time button is clicked then display date and time info
+         3-if button named red is clicked then bg color should turn red and if button green is clicked then bg color should turn green -->
+    <h1 onmouseover="fun(this)" onmouseout="fun1(this)">Heading</h1>
+    <button type="submit" value="find time" onclick="fun2(this)">submit</button>
+    <p id="demo"></p>
+    <button type="submit" value="red" onclick="fun3(this)">red</button>
+    <button type="submit" value="green" onclick="fun4(this)">green</button>
+</body>
+<script>
+    function fun(e){
+        e.style.color='yellow';
+    }
+
+    function fun1(e){
+        e.style.color='blue';
+    }
+    function fun2(e){
+        document.getElementById('demo').innerHTML=new Date();
+    }
+
+    function fun3(e){
+       document.getElementById('bd').style.backgroundColor='red'
+    }
+    function fun4(e){
+       document.getElementById('bd').style.backgroundColor='green'
+    }
+</script>
+</html>

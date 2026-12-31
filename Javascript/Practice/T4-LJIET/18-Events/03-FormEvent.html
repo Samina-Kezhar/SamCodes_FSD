@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" onsubmit="fun()">
+        <input type="text" value="hello" id="demo" onchange="uppercase()">
+        <input type="text" value="hello" onfocus="this.style.backgroundColor='yellow'" oninput="inputText(this)">
+        <input type="text" value="hello" onblur="lowercase(this)">
+        Enter name: <input type="text" id="fname">
+        <input type="submit" value="submit">
+    </form>
+</body>
+<script>
+    function uppercase() {
+        var a=document.getElementById("demo");
+        a.value=a.value.toUpperCase();
+    }
+    function lowercase(a) {
+        a.value=a.value.toLowerCase();
+    }
+    function inputText(x) {
+        x.style.color='red'
+    }
+    function fun(){
+        a=document.getElementById("fname").value
+        alert("Submitted!Welcome"+a);
+    }
+</script>
+</html>

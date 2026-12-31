@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <p onclick="demo()" id="test">Click me</p>
+    <p onclick="demo1(this)">Click me 1</p>
+    <p onclick="this.innerHTML='samina'">clickme</p>
+    <h2 onclick="alert(this.innerHTML)">byeee</h2>
+</body>
+<script>
+    function demo() {
+        document.getElementById('test').innerHTML='event occured'
+    }
+
+    function demo1(e) {
+        e.innerHTML='onlick1'
+    }
+</script>
+</html>

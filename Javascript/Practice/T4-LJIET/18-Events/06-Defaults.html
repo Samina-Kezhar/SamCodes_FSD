@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="" onsubmit="stop(event)">
+        <input type="submit" value="submit">
+    </form>
+
+    <select name="" id="" onchange="show(event)">
+        <option value="red">red</option>
+        <option value="blue">blue</option>
+    </select>
+
+    <button id="btn">click me</button>
+</body>
+<script>
+    // function stop(e){
+    //     e.preventDefaults();
+    //     alert("submited!")
+    // }
+
+    // function show(a) {
+    //     alert("selected color"+a.target.value)
+    // }
+    document.getElementById("btn").addEventListener("click",function(){
+        alert("button clicked")
+    })
+
+</script>
+</html>
